@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 AI/SW Career Vision | Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+KR:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a0b10;
+            --bg-card: #161b22;
+            --primary-neon: #39ff14; /* 형광 그린 */
+            --secondary-neon: #00d4ff; /* 형광 블루 */
+            --text-main: #f0f6fc;
+            --text-dim: #8b949e;
+            --nav-bg: rgba(10, 11, 16, 0.8);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 5%;
+            background: var(--nav-bg);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary-neon);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-neon);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 10%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            background: linear-gradient(to right, var(--primary-neon), var(--secondary-neon));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Section 1: Future Jobs Cards */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-neon);
+        }
+
+        .card h3 {
+            color: var(--secondary-neon);
+            margin-bottom: 1rem;
+        }
+
+        .card ul {
+            list-style: none;
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        .card li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Section 2: Competencies */
+        .competency-item {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            border-left: 4px solid var(--secondary-neon);
+            background: rgba(0, 212, 255, 0.05);
+        }
+
+        .competency-item h4 {
+            font-size: 1.3rem;
+            color: var(--primary-neon);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Section 3: Timeline */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: var(--text-dim);
+            top: 0;
+            bottom: 0;
+            left: 20px;
+        }
+
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            background: inherit;
+            width: 100%;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            left: 13px;
+            background-color: var(--primary-neon);
+            border: 2px solid var(--bg-dark);
+            top: 25px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-content {
+            padding: 1.5rem;
+            background: var(--bg-card);
+            border-radius: 10px;
+        }
+
+        .timeline-content h3 {
+            color: var(--secondary-neon);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            h2 { font-size: 2rem; }
+            section { padding: 80px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Vision 2026</div>
+        <ul class="nav-links">
+            <li><a href="#jobs">미래유망직무</a></li>
+            <li><a href="#competency">핵심필수역량</a></li>
+            <li><a href="#roadmap">나의 4년 로드맵</a></li>
+        </ul>
+    </nav>
+
+    <!-- Section 1: 미래유망직무 -->
+    <section id="jobs">
+        <h2>미래 유망 블루오션 직무</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>AI 에이전트 백엔드 아키텍트</h3>
+                <ul>
+                    <li>• AI 네이티브 개발 및 에이전트 기술 활용 [1]</li>
+                    <li>• Kafka, Redis 등 복잡한 메시징 시스템 운영 [1]</li>
+                    <li>• 개발 생산성 극대화(Hyper-productivity) 설계 [1]</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>물리적 AI 의료기기 설계 엔지니어</h3>
+                <ul>
+                    <li>• 소프트웨어를 넘어 로봇/의료기기 하드웨어 통합 [2]</li>
+                    <li>• Solidworks 기구 설계 및 3D 프린팅 전문성 [2]</li>
+                    <li>• 헬스케어 도메인의 높은 진입 장벽과 희소성 [2]</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>실시간 이벤트 중심 데이터 전문가</h3>
+                <ul>
+                    <li>• 에이전틱 워크플로와 실시간 처리 역량 [3]</li>
+                    <li>• 글로벌 서비스의 이벤트 중심 아키텍처 제어 [3]</li>
+                    <li>• 자동화하기 어려운 고난도 인프라 영역 [3]</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: 핵심필수역량 -->
+    <section id="competency">
+        <h2>2026 채용 시장 핵심 역량</h2>
+        <div class="competency-item">
+            <h4>1. AI 에이전트 활용 및 SDLC 가속화</h4>
+            <p>Claude, Cursor 등 AI 도구를 활용하여 개발 및 운영 효율을 극대화하는 능력입니다 [4, 5].</p>
+        </div>
+        <div class="competency-item">
+            <h4>2. 도메인 특화 지식 기반 아키텍처 설계</h4>
+            <p>산업별 비즈니스 로직(의료, 커머스 등)을 깊이 이해하고 확장성 있는 인프라를 설계하는 역량입니다 [5].</p>
+        </div>
+        <div class="competency-item">
+            <h4>3. 자기 주도적 'AI-Readiness'</h4>
+            <p>새로운 기술을 스스로 학습하고 문제를 정의하여 즉시 현업에 적용하는 학습 민첩성입니다 [6].</p>
+        </div>
+    </section>
+
+    <!-- Section 3: 나의 4년 로드맵 -->
+    <section id="roadmap">
+        <h2>대체 불가능한 개발자 로드맵</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>1학년: AI 네이티브 기초</h3>
+                    <p>CS 기초(Java, Python) 학습 및 AI 에이전트를 활용한 초소형 팀 개발 방식 체득 [7].</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>2학년: 시스템 아키텍처 심화</h3>
+                    <p>Spring, React 실무 스택과 Redis, Kafka 기반 실시간 데이터 처리 최적화 경험 [8].</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>3학년: 도메인 및 MAS 확보</h3>
+                    <p>멀티에이전트 시스템(MAS) 설계 및 의료/금융 등 특정 도메인 특화 모델(DSLM) 연구 [8].</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>4학년: 보안 및 거버넌스 완성</h3>
+                    <p>선제적 사이버보안 체계 구축 및 디지털 신뢰를 담보하는 엔터프라이즈급 서비스 고도화 [9].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                document.querySelector(targetId).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Fade-in effect on scroll
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = "0";
+            section.style.transform = "translateY(20px)";
+            section.style.transition = "all 0.6s ease-out";
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
